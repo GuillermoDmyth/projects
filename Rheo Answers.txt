@@ -1,0 +1,14 @@
+1. “Tell me about your background and how it prepares you for this role.”
+
+What they want:
+Can you bridge engineering fundamentals, hands-on troubleshooting, and customer-facing responsibility?
+
+Your strongest answer angle: systems thinker + calm under pressure + field-relevant technical breadth.
+
+Suggested response:
+
+I come from a strong engineering background with a focus on understanding complex systems end-to-end, not just individual components. Over the past several years, I’ve worked hands-on with instrumentation that combines mechanical assemblies, electronics, sensors, fluid systems, and software.
+
+What I’ve found is that I’m particularly effective in field environments where problems aren’t textbook failures — they’re a combination of user behavior, environment, hardware drift, and software configuration. I stay calm, ask good diagnostic questions, and work methodically until the root cause is clear.
+
+I also genuinely enjoy working with customers. I like helping them understand why something behaves the way it does, not just fixing it and leaving. That combination of technical depth and communication is what drew me to this role at RheoSense.
